@@ -9,10 +9,10 @@
       "created": 1797322789497
     },
     {
+      "id": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
       "name": "ويندز",
       "order": 1,
-      "created": 1797322789498,
-      "id": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d"
+      "created": 1797322789498
     },
     {
       "id": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
@@ -28,10 +28,11 @@
       "kind": "cmd",
       "notes": "",
       "created": 1797322973850,
-      "updated": 1797323001253,
+      "updated": 1797324428017,
       "shell": "ps",
-      "admin": true,
+      "admin": false,
       "code": "irm \"https://christitus.com/win\" | iex",
+      "imgs": [],
       "id": "db07bf5b-ba8a-4388-9042-18baf4527017"
     }
   ]
