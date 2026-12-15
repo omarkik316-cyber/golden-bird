@@ -28,9 +28,9 @@
       "kind": "cmd",
       "notes": "",
       "created": 1797322973850,
-      "updated": 1797322973850,
+      "updated": 1797323001253,
       "shell": "ps",
-      "admin": false,
+      "admin": true,
       "code": "irm \"https://christitus.com/win\" | iex",
       "id": "db07bf5b-ba8a-4388-9042-18baf4527017"
     }
