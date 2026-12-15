@@ -3,29 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: blob: https://raw.githubusercontent.com; connect-src 'self' https://api.github.com; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>أدواتي</title>
-<meta name="description" content="أدواتي: برامجي وأوامري وموداتي في مكان واحد.">
+<meta name="description" content="برامجي وأوامري وموداتي في مكان واحد.">
+<meta property="og:title" content="أدواتي">
+<meta property="og:description" content="برامجي وأوامري وموداتي في مكان واحد.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://omarkik316-cyber.github.io/golden-bird/og.png">
+<meta name="theme-color" content="#0e0c09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#efece6,#121110);--pan:light-dark(#fbfaf7,#1b1a18);--side:light-dark(#e4e0d7,#0c0b0a);--ink:light-dark(#15130f,#eeeae3);--mut:light-dark(#5e5951,#a29c92);--line:light-dark(#d6d1c7,#2e2b27);--acc:light-dark(#c4401a,#f0683e);--accbg:light-dark(#f7e2d9,#3a1d13);--on:#fff;--code:light-dark(#f2efe9,#141311);--blue:light-dark(#2a55c9,#86a4ff);--bluebg:light-dark(#e3e9fa,#1b2442);--olive:light-dark(#5b6b12,#bccf5e);--olivebg:light-dark(#ebefd6,#262b10)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
-::selection{background:var(--acc);color:var(--on)}
-button,input,select,textarea{font:inherit;color:inherit;accent-color:var(--acc);caret-color:var(--acc)}
-button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--pan);padding:0 14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:background .15s,border-color .15s}
-button:hover{border-color:var(--mut)}button:disabled{opacity:.5;cursor:default}
-:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-.pri{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}.pri:hover{border-color:var(--ink)}
-svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-code,pre,.mono{font-family:"JetBrains Mono",ui-monospace,monospace;direction:ltr;unicode-bidi:isolate;text-align:start}
-pre{overflow-x:auto}
-.hide{display:none!important}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Reem+Kufi:wght@500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -39,134 +30,64 @@ pre{overflow-x:auto}
   <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
   <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16z"/></symbol>
   <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11m-5-5 5 5 5-5M5 20h14"/></symbol>
-  <symbol id="i-out" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+  <symbol id="i-out" viewBox="0 0 24 24"><path d="M10 4H4v6M4 4l9 9M6 14v5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1h-5"/></symbol>
   <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></symbol>
-  <symbol id="i-save" viewBox="0 0 24 24"><path d="M5 3h11l3 3v15H5z"/><path d="M8 3v5h7M8 21v-7h8v7"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+  <symbol id="i-img" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="9" cy="10" r="2"/><path d="m21 16-5-5-9 9"/></symbol>
+  <symbol id="i-next" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-prev" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></symbol>
 </svg>
 
-<style>
-.top{position:sticky;top:0;z-index:5;background:var(--side);border-bottom:1px solid var(--line)}
-.tin{display:flex;align-items:center;gap:12px 16px;padding:12px 20px;flex-wrap:wrap}
-h1{margin:0;font-size:28px;line-height:1.3;font-weight:700;display:flex;align-items:center;gap:10px}
-h1 .mk{width:34px;height:34px;border-radius:8px;background:var(--acc);color:var(--on);display:grid;place-items:center}
-h1 .mk svg{width:20px;height:20px}
-.srch{flex:1 1 280px;position:relative;display:flex;align-items:center}
-.srch svg{position:absolute;inset-inline-start:14px;color:var(--mut);pointer-events:none}
-.srch input{width:100%;height:46px;border:1px solid var(--line);border-radius:10px;background:var(--pan);padding:0 44px;font-size:16px}
-.srch kbd{position:absolute;inset-inline-end:12px;font:500 13px "JetBrains Mono",monospace;border:1px solid var(--line);box-shadow:0 1px 0 var(--line);border-radius:5px;padding:0 6px;color:var(--mut);background:var(--bg)}
-.tact{display:flex;gap:8px;align-items:center}
-.vo{font-size:14px;color:var(--mut);border:1px solid var(--line);border-radius:8px;padding:0 12px;line-height:42px}
-@media(max-width:640px){.tact .lbl{display:none}.tact button{padding:0 12px}.srch kbd{display:none}}
-@media(hover:none){.srch kbd{display:none}}
-</style>
-<header class="top">
-  <div class="tin">
-    <h1><span class="mk"><svg><use href="#i-term"/></svg></span>أدواتي</h1>
-    <label class="srch"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="ابحث في كل شي" aria-label="بحث"><kbd aria-hidden="true">/</kbd></label>
-    <div class="tact">
-      <span id="saving" class="vo hide" role="status">يحفظ…</span><span id="viewOnly" class="vo hide">عرض فقط</span><button id="bLogin" class="hide" type="button">دخول</button><button id="bBackup" class="hide" type="button" aria-label="نسخة احتياطية"><svg><use href="#i-save"/></svg><span class="lbl">نسخة احتياطية</span></button>
-      <button id="bAdd" class="pri hide" type="button"><svg><use href="#i-plus"/></svg>أضف عنصر</button>
+<header class="hero">
+  <div class="hin">
+    <div class="brand">
+      <svg class="bird" viewBox="0 0 96 72" role="img" aria-label="طائر ذهبي">
+        <g class="wingFar"><path d="M50 37 C52 28 57 21 66 16 C63 24 61 31 60 38 Z"/></g>
+        <path d="M11 38 C17 32 30 31 44 34 C58 37 71 40 86 41 C76 46 60 49 44 47 C30 46 18 44 11 38 Z"/>
+        <path d="M11 38 C8 37 5 38 3 41 C6 40.5 8.5 41 11 41.5"/>
+        <path d="M84 41 L95 35"/>
+        <path d="M84 42 L95 48"/>
+        <g class="wingWrap"><path class="wing" d="M40 36 C44 23 56 11 80 4 C72 15 66 25 60 37 Z"/></g>
+        <circle class="eye" cx="17" cy="37" r="1.4"/>
+      </svg>
+      <div>
+        <h1>أدواتي</h1>
+        <p class="lede">برامجي وأوامري وموداتي في مكان واحد.</p>
+        <button type="button" id="runChip" class="chip"><span class="dot"></span><span id="runChipT">فعّل التشغيل بضغطة</span></button>
+      </div>
     </div>
+    <figure class="term" aria-label="من أوامري">
+      <div class="tbar"><span id="termName" class="tn">أوامرك بتنكتب هنا</span><span class="tt"><svg><use href="#i-term"/></svg>PowerShell</span></div>
+      <pre class="tbody"><span class="pr">PS C:\&gt;</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></pre>
+      <div class="tfoot"><button type="button" id="termRun" class="run pri hide"><svg><use href="#i-play"/></svg>شغّله</button></div>
+    </figure>
   </div>
 </header>
 
-<style>
-.shell{display:grid;grid-template-columns:240px minmax(0,1fr);min-height:calc(100vh - 71px)}
-aside{background:var(--side);border-inline-end:1px solid var(--line);padding:16px 12px;display:flex;flex-direction:column;gap:2px}
-aside .hd{font-size:13px;color:var(--mut);padding:4px 10px 8px}
-aside button{justify-content:space-between;border:0;background:transparent;text-align:start;width:100%;font-weight:500}
-aside button:hover{background:var(--bg)}
-aside button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
-aside .n{font:500 13px "JetBrains Mono",monospace;opacity:.7}
-aside .add{color:var(--mut);justify-content:flex-start;margin-top:6px;border:1px dashed var(--line)}
-@media(max-width:820px){
- .shell{grid-template-columns:1fr}
- aside{flex-direction:row;overflow-x:auto;border-inline-end:0;border-bottom:1px solid var(--line);padding:8px 12px;gap:6px}
- aside .hd{display:none}aside button{width:auto;flex:none;gap:10px;border:1px solid var(--line)}aside .add{margin:0}
-}
-main{padding:20px clamp(16px,3vw,36px) 80px;max-width:1100px;width:100%}
-.mh{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-.mh h2{margin:0;font-size:24px;line-height:1.35}
-.mh .c{color:var(--mut);font-size:15px;font-weight:400;margin-inline-start:8px}
-.mt{display:flex;gap:8px;flex-wrap:wrap}
-.mt select{height:44px;border:1px solid var(--line);border-radius:8px;background:var(--pan);padding:0 10px}
-.mt button{color:var(--mut)}
-.state{padding:12px 16px;border-radius:10px;background:var(--accbg);color:var(--acc);margin-bottom:14px;display:none}
-</style>
+<div class="bar" id="bar">
+  <div class="bin">
+    <label class="srch"><svg><use href="#i-search"/></svg><input id="q" type="search" placeholder="ابحث في كل شي" aria-label="بحث"><kbd aria-hidden="true">/</kbd></label>
+    <select id="sort" aria-label="الترتيب"><option value="new">الأحدث أولاً</option><option value="az">أبجدياً</option><option value="kind">حسب النوع</option></select>
+    <span id="saving" class="vo hide" role="status"><i class="spin"></i>يحفظ</span>
+    <span id="viewOnly" class="vo hide">عرض فقط</span>
+    <button id="bLogin" class="hide" type="button">دخول</button>
+    <button id="bSet" type="button" aria-label="الإعدادات"><svg><use href="#i-gear"/></svg><span class="lbl">الإعدادات</span></button>
+    <button id="bAdd" class="pri hide" type="button"><svg><use href="#i-plus"/></svg>أضف</button>
+  </div>
+</div>
+
 <div class="shell">
-  <aside id="tabs" aria-label="الأقسام"></aside>
+  <aside id="tabs" aria-label="الأقسام"><span class="pill" aria-hidden="true"></span><div class="hd">الأقسام</div><div id="tabList"></div></aside>
   <main>
     <div id="state" class="state" role="status"></div>
-    <div class="mh">
-      <h2 id="curT">الكل</h2>
-      <div class="mt"><div id="secTools"></div><select id="sort" aria-label="الترتيب"><option value="new">الأحدث أولاً</option><option value="az">أبجدياً</option><option value="kind">حسب النوع</option></select></div>
-    </div>
-
-<style>
-.list{display:grid;gap:10px}
-.row{display:grid;grid-template-columns:40px minmax(0,1fr) auto;gap:4px 14px;padding:14px 16px;background:var(--pan);border:1px solid var(--line);border-radius:12px;align-items:start}
-.ki{width:40px;height:40px;border-radius:10px;display:grid;place-items:center}
-.k-cmd .ki{background:var(--accbg);color:var(--acc)}.k-file .ki{background:var(--bluebg);color:var(--blue)}.k-link .ki{background:var(--olivebg);color:var(--olive)}
-.ki svg{width:20px;height:20px}
-.nm{font-weight:700;font-size:17px;line-height:1.4;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.tag{font-size:12.5px;font-weight:500;padding:0 8px;border-radius:6px;border:1px solid var(--line);color:var(--mut);line-height:22px}
-.tag.adm{border-color:transparent;background:var(--acc);color:var(--on);display:inline-flex;gap:4px;align-items:center}.tag.adm svg{width:13px;height:13px}
-.meta{color:var(--mut);font-size:14.5px;margin-top:2px;overflow-wrap:anywhere}
-.meta code{font-size:13px}
-.snip{grid-column:2/-1;margin:8px 0 0;background:var(--code);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px;line-height:1.6;white-space:pre;max-height:4.4em;overflow-x:auto;overflow-y:hidden;color:var(--ink)}
-.acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.acts button,.acts a{min-height:40px;font-size:14px}
-.acts a{display:inline-flex;align-items:center;gap:6px;padding:0 14px;border-radius:8px;text-decoration:none;font-weight:700;color:var(--on)}
-.k-file .acts a{background:var(--blue)}.k-link .acts a{background:var(--olive)}
-:root .k-file .acts a,:root .k-link .acts a{color:light-dark(#fff,#0c0b0a)}
-.acts .run{background:var(--acc);border-color:var(--acc);color:var(--on);font-weight:700}
-.acts .ic{color:var(--mut);padding:0 10px}
-.acts svg{width:16px;height:16px}
-@media(max-width:640px){.row{grid-template-columns:40px minmax(0,1fr)}.acts{grid-column:1/-1;justify-content:flex-start}.snip{grid-column:1/-1}}
-.sk{height:76px;border-radius:12px;background:var(--pan);border:1px solid var(--line);animation:pl 1.4s ease-in-out infinite alternate}
-@keyframes pl{from{opacity:1}to{opacity:.45}}
-.empty{padding:40px 24px;background:var(--pan);border:1px dashed var(--line);border-radius:14px}
-.empty h3{margin:0 0 6px;font-size:22px}
-.empty p{margin:0;color:var(--mut);max-width:60ch}
-.empty .go{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}
-.kinds3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;margin-top:22px}
-.kinds3 div{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--mut)}
-.kinds3 b{color:var(--ink);display:block;font-size:15px}
-</style>
+    <div class="mh"><h2 id="curT">الكل</h2><div id="secTools"></div></div>
     <div id="list" class="list" aria-live="polite"><div class="sk"></div><div class="sk"></div><div class="sk"></div></div>
   </main>
 </div>
+<footer class="foot"><span>مستضاف على GitHub</span><span>·</span><a href="https://github.com/omarkik316-cyber/golden-bird" target="_blank" rel="noopener noreferrer">المستودع</a></footer>
 
-<style>
-.toast{position:fixed;bottom:20px;inset-inline-start:50%;transform:translateX(50%);background:var(--ink);color:var(--bg);border-radius:10px;padding:6px 6px 6px 16px;padding-inline-start:16px;display:flex;align-items:center;gap:12px;z-index:20;box-shadow:0 8px 24px #0004}
-.toast button{background:transparent;border-color:transparent;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:3px}
-dialog{border:0;border-radius:14px;padding:4px 0;background:var(--pan);color:var(--ink);width:min(620px,calc(100vw - 24px));max-height:calc(100vh - 24px);box-shadow:0 20px 50px #0006}
-dialog::backdrop{background:#0009}
-.dh{padding:18px 20px 0;display:flex;justify-content:space-between;align-items:center;gap:10px}
-.dh h3{margin:0;font-size:21px;line-height:1.4}
-.db{padding:14px 20px;display:grid;gap:14px}
-.df{padding:0 20px 18px;display:flex;gap:8px;flex-wrap:wrap}
-label{display:grid;gap:4px;font-size:14px;color:var(--mut)}
-label input,label select,label textarea{font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px;color:var(--ink)}
-label textarea{min-height:120px;resize:vertical}
-textarea.code,input.ltr{direction:ltr;text-align:start;font-family:"JetBrains Mono",monospace;font-size:14px}
-.kinds{display:flex;gap:6px;flex-wrap:wrap}
-.kinds label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:0 12px;min-height:44px;color:var(--ink);cursor:pointer}
-.kinds label:has(input:checked){border-color:var(--ink);background:var(--bg);font-weight:700}
-.kinds input{position:absolute;opacity:0;pointer-events:none}
-.kinds label:has(input:focus-visible){outline:3px solid var(--acc);outline-offset:2px}
-.chk{display:flex;align-items:center;gap:8px;color:var(--ink);font-size:15px}
-.chk input{width:20px;height:20px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px}
-.warn{background:var(--accbg);color:var(--acc);border-radius:8px;padding:10px 12px;font-size:15px;display:flex;gap:8px;align-items:flex-start}
-.warn svg{margin-top:3px}
-.cmdbox{background:var(--code);border:1px solid var(--line);border-radius:8px;padding:12px;max-height:240px;margin:0;font-size:13.5px;white-space:pre}
-.steps{margin:0;padding-inline-start:20px;font-size:15px;display:grid;gap:4px}
-.steps kbd{font:500 13px "JetBrains Mono",monospace;border:1px solid var(--line);box-shadow:0 1px 0 var(--line);border-radius:5px;padding:0 5px;background:var(--bg)}
-.x{min-height:40px;width:40px;padding:0;border:0;background:transparent;color:var(--mut)}
-.del{margin-inline-start:auto;color:var(--acc)}
-</style>
-<div id="toast" class="toast hide" role="status"><span id="tMsg"></span><button type="button" id="tUndo">تراجع</button></div>
+<div id="toast" class="toast hide" role="status"><span id="tMsg"></span><button type="button" id="tAct" class="hide"></button></div>
 
 <dialog id="dItem" aria-labelledby="dItemT">
   <form id="fItem" method="dialog">
@@ -174,7 +95,7 @@ textarea.code,input.ltr{direction:ltr;text-align:start;font-family:"JetBrains Mo
     <div class="db">
       <label>الاسم<input id="iName" required maxlength="120" autocomplete="off"></label>
       <label>القسم<select id="iSec" required></select></label>
-      <div role="radiogroup" aria-label="النوع"><div style="font-size:14px;color:var(--mut);margin-bottom:4px">النوع</div>
+      <div role="radiogroup" aria-label="النوع"><div style="font-size:14px;color:var(--mut);margin-bottom:5px">النوع</div>
         <div class="kinds">
           <label><input type="radio" name="kind" value="cmd" checked><svg><use href="#i-term"/></svg>أمر</label>
           <label><input type="radio" name="kind" value="file"><svg><use href="#i-box"/></svg>برنامج / ملف</label>
@@ -199,20 +120,36 @@ textarea.code,input.ltr{direction:ltr;text-align:start;font-family:"JetBrains Mo
       <div id="kLink" class="db hide" style="padding:0">
         <label>الرابط<input id="iUrl" class="ltr" type="url" placeholder="https://"></label>
       </div>
+      <div><div style="font-size:14px;color:var(--mut);margin-bottom:5px">الصور (اسحبها هنا أو الصقها بـ Ctrl+V)</div><div id="iImgs" class="imgs"></div></div>
       <label>ملاحظات<textarea id="iNotes" style="min-height:70px" placeholder="وش يسوي، متى أستخدمه، تنبيهات"></textarea></label>
     </div>
     <div class="df"><button type="submit" class="pri">حفظ</button><button type="button" data-close>إلغاء</button><button type="button" id="bDel" class="hide del">حذف</button></div>
   </form>
 </dialog>
 
+<dialog id="dRunner" aria-labelledby="dRunnerT">
+  <div class="dh"><h3 id="dRunnerT">شغّل الأوامر بضغطة</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <p style="margin:0">ثبّت «مشغّل أدواتي» على ويندوز مرة وحدة. بعدها زر «تشغيل» يفتح الأمر على طول، بعد ما توافق على نافذة تأكيد فيها الأمر كامل.</p>
+    <ol class="steps">
+      <li>افتح PowerShell عادي: اضغط <kbd>Win</kbd> + <kbd>X</kbd> واختر <b>Terminal</b>.</li>
+      <li>الصق هذا السطر واضغط <kbd>Enter</kbd>:
+        <div class="cmdline" style="margin-top:6px"><pre id="instCmd"></pre><button type="button" id="bCopyInst" aria-label="نسخ أمر التثبيت"><svg><use href="#i-copy"/></svg></button></div></li>
+      <li>ارجع هنا واضغط «جرّبه». أول مرة المتصفح بيسألك إذا تسمح يفتح الرابط: اختر <b>فتح</b>، وعلّم «السماح دائماً».</li>
+    </ol>
+    <p class="note">المشغّل يقرأ الأوامر من قائمتك في GitHub بس، وما يشغّل شي بدون موافقتك. <a id="aRunnerSrc" href="runner/install.ps1" target="_blank" rel="noopener">شوف كود المشغّل</a>.</p>
+  </div>
+  <div class="df"><button type="button" id="bTryRun" class="pri"><svg><use href="#i-bolt"/></svg>ثبّتته، جرّبه</button><button type="button" id="bRunCopy">بدون مشغّل: انسخ الأمر</button><button type="button" data-close>إلغاء</button></div>
+</dialog>
+
 <dialog id="dRun" aria-labelledby="dRunT">
-  <div class="dh"><h3 id="dRunT">تشغيل الأمر؟</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+  <div class="dh"><h3 id="dRunT">نسخ الأمر</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
   <div class="db">
     <div id="rWarn" class="warn"></div>
     <pre id="rCode" class="cmdbox"></pre>
     <ol id="rSteps" class="steps hide"></ol>
   </div>
-  <div class="df"><button type="button" id="bCopyRun" class="pri">موافق، انسخ الأمر</button><button type="button" data-close>إلغاء</button></div>
+  <div class="df"><button type="button" id="bCopyRun" class="pri">انسخ الأمر</button><button type="button" data-close>إغلاق</button></div>
 </dialog>
 
 <dialog id="dSec" aria-labelledby="dSecT">
@@ -229,34 +166,59 @@ textarea.code,input.ltr{direction:ltr;text-align:start;font-family:"JetBrains Mo
   <div class="df"><button type="button" id="aYes" class="pri">نعم</button><button type="button" data-close>إلغاء</button></div>
 </dialog>
 
+<dialog id="dSet" aria-labelledby="dSetT">
+  <div class="dh"><h3 id="dSetT">الإعدادات</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <div class="sect" style="border:0;padding:0">
+      <h4>التشغيل بضغطة</h4>
+      <p class="note" id="runState"></p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="bRunSetup"><svg><use href="#i-bolt"/></svg>طريقة التثبيت</button><button type="button" id="bRunToggle"></button></div>
+      <p class="note">للإزالة من ويندوز، الصق هذا في PowerShell:</p>
+      <div class="cmdline"><pre id="uninstCmd"></pre><button type="button" id="bCopyUninst" aria-label="نسخ أمر الإزالة"><svg><use href="#i-copy"/></svg></button></div>
+    </div>
+    <div class="sect own">
+      <h4>نسخة احتياطية</h4>
+      <p class="note">احفظ كل أقسامك وعناصرك في ملف، وترجعها منه وقت ما تحتاج.</p>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button type="button" id="bExport"><svg><use href="#i-down"/></svg>تنزيل ملف النسخة</button><label class="addimg" style="width:auto;height:44px;padding:0 16px;color:var(--ink);font-size:16px;border-style:solid">استرجاع من ملف<input id="fImport" type="file" accept=".json,application/json" class="vh"></label></div>
+      <div id="bkMsg" class="warn hide"></div>
+    </div>
+    <div class="sect own">
+      <h4>الحساب</h4>
+      <div><button type="button" id="bLogout" class="del" style="margin:0">خروج من هذا الجهاز</button></div>
+    </div>
+  </div>
+</dialog>
+
 <dialog id="dLogin" aria-labelledby="dLoginT">
   <form id="fLogin" method="dialog">
     <div class="dh"><h3 id="dLoginT">دخول المالك</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
     <div class="db">
       <p style="margin:0">التعديل محصور على صاحب المستودع. تدخل مرة وحدة بمفتاح من GitHub:</p>
       <ol class="steps">
-        <li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer" style="color:var(--acc)">صفحة إنشاء مفتاح في GitHub</a>.</li>
+        <li>افتح <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener noreferrer">صفحة إنشاء مفتاح في GitHub</a>.</li>
         <li>في <b>Repository access</b> اختر <b>Only select repositories</b> ثم <bdi>golden-bird</bdi>.</li>
         <li>في <b>Permissions</b> خل <b>Contents</b> على <b>Read and write</b>.</li>
         <li>اضغط <b>Generate token</b> وانسخه هنا.</li>
       </ol>
       <label>المفتاح<input id="lTok" class="ltr" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_..." required></label>
-      <p style="margin:0;font-size:14px;color:var(--mut)">المفتاح ينحفظ في هذا المتصفح بس، وما ينرسل لأي مكان غير GitHub.</p>
+      <p class="note">المفتاح ينحفظ في هذا المتصفح بس، وما ينرسل لأي مكان غير GitHub.</p>
       <div id="lMsg" class="warn hide"></div>
     </div>
     <div class="df"><button type="submit" class="pri">دخول</button><button type="button" data-close>إلغاء</button></div>
   </form>
 </dialog>
 
-<dialog id="dBk" aria-labelledby="dBkT">
-  <div class="dh"><h3 id="dBkT">نسخة احتياطية والحساب</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
-  <div class="db">
-    <p style="margin:0">احفظ كل أقسامك وعناصرك في ملف، وترجعها منه وقت ما تحتاج.</p>
-    <div id="bkMsg" class="warn hide"></div>
-  </div>
-  <div class="df"><button type="button" id="bExport" class="pri"><svg><use href="#i-down"/></svg>تنزيل ملف النسخة</button><label style="display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:8px;padding:0 14px;min-height:44px;cursor:pointer;color:var(--ink);font-size:16px">استرجاع من ملف<input id="fImport" type="file" accept=".json,application/json" class="hide"></label><button type="button" id="bLogout" class="del">خروج من هذا الجهاز</button></div>
+<dialog id="dImg" aria-labelledby="lbT">
+  <div class="dh"><h3 id="lbT"></h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+  <div class="lbw"><img id="lbImg" alt=""></div>
+  <div class="df"><button type="button" id="lbPrev" aria-label="السابقة"><svg><use href="#i-prev"/></svg></button><span id="lbN"></span><button type="button" id="lbNext" aria-label="التالية"><svg><use href="#i-next"/></svg></button></div>
 </dialog>
 
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/Flip.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/DrawSVGPlugin.min.js"></script>
+<script src="fx.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
