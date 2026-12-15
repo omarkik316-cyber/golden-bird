@@ -199,3 +199,24 @@ textarea.code,input.ltr{direction:ltr;text-align:start;font-family:var(--mono);f
 #dImg .df{justify-content:center;align-items:center;padding-top:12px}
 #dImg button{background:#1a1611;border-color:#2f281d;color:#f4ecdc}
 #lbN{font:500 14px var(--mono);color:#a89c86;min-width:64px;text-align:center}
+
+/* ---------- files ---------- */
+.fls{display:flex;flex-wrap:wrap;gap:7px}
+.fl{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:10px;background:var(--pan2);color:var(--ink);text-decoration:none;font-size:14px;max-width:100%;font-weight:500}
+.fl span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:30ch}
+.fl b{font:500 12.5px var(--mono);color:var(--mut);white-space:nowrap}
+.fl svg{width:15px;height:15px;color:var(--blue)}
+.fl:hover{border-color:var(--blue)}
+.fl.wait{opacity:.85}
+.fsec{display:grid;gap:8px}
+.flbl{font-size:14px;color:var(--mut)}
+.flist{display:grid;gap:6px}
+.fd{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:10px;padding-block:3px;padding-inline:12px 4px;background:var(--bg)}
+.fdn{flex:1;display:flex;gap:8px;align-items:center;min-width:0}
+.fdn span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fdn svg{color:var(--blue)}
+.fd b{font:500 12.5px var(--mono);color:var(--mut);white-space:nowrap}
+.frow{display:flex;gap:8px;flex-wrap:wrap}
+.addfile{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 14px;border:1px dashed var(--line);border-radius:10px;color:var(--ink);cursor:pointer;font-size:15px;position:relative}
+.addfile:hover{border-color:var(--gold)}
+.addfile:focus-within{outline:3px solid var(--gold);outline-offset:2px}

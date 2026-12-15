@@ -93,6 +93,7 @@
   <form id="fItem" method="dialog">
     <div class="dh"><h3 id="dItemT">عنصر جديد</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
     <div class="db">
+      <div id="iMsg" class="warn hide" role="alert"></div>
       <label>الاسم<input id="iName" required maxlength="120" autocomplete="off"></label>
       <label>القسم<select id="iSec" required></select></label>
       <div role="radiogroup" aria-label="النوع"><div style="font-size:14px;color:var(--mut);margin-bottom:5px">النوع</div>
@@ -116,6 +117,15 @@
           <label>الحجم<input id="iSize" placeholder="18 GB"></label>
           <label>الإصدار<input id="iVer" placeholder="2024.1"></label>
         </div>
+        <div class="fsec">
+          <div class="flbl">الملفات</div>
+          <div id="iFlist" class="flist"></div>
+          <div class="frow">
+            <label class="addfile"><svg><use href="#i-plus"/></svg><span>ملف صغير (لين 25 ميجا)</span><input id="iFileUp" type="file" multiple class="vh"></label>
+            <button type="button" id="bBigUp"><svg><use href="#i-bolt"/></svg>ملف كبير بالمشغّل</button>
+          </div>
+          <p class="note">الكبير يرتفع من ويندوز بالمشغّل، لين 2 جيجا للملف، والأكبر يتقسّم أجزاء تلقائياً. الملفات يقدر يحمّلها أي أحد معه الرابط.</p>
+        </div>
       </div>
       <div id="kLink" class="db hide" style="padding:0">
         <label>الرابط<input id="iUrl" class="ltr" type="url" placeholder="https://"></label>
@@ -130,7 +140,8 @@
 <dialog id="dRunner" aria-labelledby="dRunnerT">
   <div class="dh"><h3 id="dRunnerT">شغّل الأوامر بضغطة</h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
   <div class="db">
-    <p style="margin:0">ثبّت «مشغّل أدواتي» على ويندوز مرة وحدة. بعدها زر «تشغيل» يفتح الأمر على طول، بعد ما توافق على نافذة تأكيد فيها الأمر كامل.</p>
+    <p id="runUpd" class="warn hide">المشغّل عندك من الإصدار الأول، ويحتاج تحديث عشان يرفع وينزّل الملفات. الصق أمر التثبيت مرة ثانية.</p>
+    <p style="margin:0">ثبّت «مشغّل أدواتي» على ويندوز مرة وحدة. بعدها زر «تشغيل» يفتح الأمر على طول بعد ما توافق، وزر «ملف كبير بالمشغّل» يرفع ملفاتك لين 2 جيجا للملف (والأكبر يتقسّم أجزاء).</p>
     <ol class="steps">
       <li>افتح PowerShell عادي: اضغط <kbd>Win</kbd> + <kbd>X</kbd> واختر <b>Terminal</b>.</li>
       <li>الصق هذا السطر واضغط <kbd>Enter</kbd>:
@@ -206,6 +217,18 @@
     </div>
     <div class="df"><button type="submit" class="pri">دخول</button><button type="button" data-close>إلغاء</button></div>
   </form>
+</dialog>
+
+<dialog id="dParts" aria-labelledby="dPartsT">
+  <div class="dh"><h3 id="dPartsT"></h3><button type="button" class="x" data-close aria-label="إغلاق"><svg><use href="#i-x"/></svg></button></div>
+  <div class="db">
+    <p style="margin:0">هذا الملف كبير، فهو مقسوم أجزاء. حمّلها كلها في نفس المجلد:</p>
+    <div id="pList" class="fls"></div>
+    <p style="margin:0">بعدها افتح CMD في نفس المجلد والصق هذا السطر، وبيدمجها في الملف الأصلي:</p>
+    <div class="cmdline"><pre id="pCmd"></pre><button type="button" id="bCopyParts" aria-label="نسخ أمر الدمج"><svg><use href="#i-copy"/></svg></button></div>
+    <p class="note">أو ثبّت مشغّل أدواتي على ويندوز، وزر «تحميل» يسوي هذا كله بضغطة.</p>
+  </div>
+  <div class="df"><button type="button" id="bPartsRunner"><svg><use href="#i-bolt"/></svg>طريقة تثبيت المشغّل</button><button type="button" data-close>إغلاق</button></div>
 </dialog>
 
 <dialog id="dImg" aria-labelledby="lbT">
