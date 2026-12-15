@@ -36,6 +36,7 @@
       "imgs": []
     },
     {
+      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3",
       "name": "مود ثيم لستيم",
       "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
       "kind": "cmd",
@@ -45,8 +46,7 @@
       "shell": "ps",
       "admin": false,
       "code": "$z=\"$env:TEMP\\ConsoleHome.zip\"; iwr \"https://github.com/ZZxx1923/new/raw/main/update/1.14.4/Console-Home-1.14.4.zip\" -OutFile $z -UseBasicParsing; $d=\"$env:TEMP\\ConsoleHome\"; rm $d -r -fo -ea 0; Expand-Archive $z $d -Force; $s=(gp HKCU:\\Software\\Valve\\Steam).SteamPath; cp \"$d\\Console Home\" \"$s\\millennium\\themes\" -r -fo; \"Done - Console Home installed\"\n",
-      "imgs": [],
-      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3"
+      "imgs": []
     },
     {
       "name": "تعريب لعبه show runner",
@@ -54,12 +54,13 @@
       "kind": "file",
       "notes": "",
       "created": 1797325422757,
-      "updated": 1797325422757,
+      "updated": 1797326397468,
       "url": "",
       "path": "C:\\Users\\ecec\\Downloads\\SnowRunner_Arabic.zip",
       "size": "",
       "ver": "",
       "imgs": [],
+      "files": [],
       "id": "ace39600-5e6d-4573-b19c-3c399810633f"
     }
   ]
