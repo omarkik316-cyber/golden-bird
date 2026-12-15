@@ -23,6 +23,7 @@
   ],
   "items": [
     {
+      "id": "db07bf5b-ba8a-4388-9042-18baf4527017",
       "name": "تويك نظامي",
       "sec": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
       "kind": "cmd",
@@ -32,8 +33,22 @@
       "shell": "ps",
       "admin": false,
       "code": "irm \"https://christitus.com/win\" | iex",
-      "imgs": [],
-      "id": "db07bf5b-ba8a-4388-9042-18baf4527017"
+      "imgs": []
+    },
+    {
+      "name": "مود ثيم لستيم",
+      "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
+      "kind": "cmd",
+      "notes": "",
+      "created": 1797325155025,
+      "updated": 1797325155025,
+      "shell": "ps",
+      "admin": false,
+      "code": "$z=\"$env:TEMP\\ConsoleHome.zip\"; iwr \"https://github.com/ZZxx1923/new/raw/main/update/1.14.4/Console-Home-1.14.4.zip\" -OutFile $z -UseBasicParsing; $d=\"$env:TEMP\\ConsoleHome\"; rm $d -r -fo -ea 0; Expand-Archive $z $d -Force; $s=(gp HKCU:\\Software\\Valve\\Steam).SteamPath; cp \"$d\\Console Home\" \"$s\\millennium\\themes\" -r -fo; \"Done - Console Home installed\"\n",
+      "imgs": [
+        "images/f97f5dfe-f416-4305-909c-be0891eb26f3-v7kz3x.webp"
+      ],
+      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3"
     }
   ]
 }
