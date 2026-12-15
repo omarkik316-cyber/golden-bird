@@ -1,6 +1,25 @@
 {
   "app": "adawati",
   "v": 1,
-  "sections": [],
+  "sections": [
+    {
+      "id": "921ce4dc-6186-4f39-997f-592b457cd051",
+      "name": "برامج",
+      "order": 0,
+      "created": 1797322789497
+    },
+    {
+      "id": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
+      "name": "أوامر وتويكات",
+      "order": 1,
+      "created": 1797322789498
+    },
+    {
+      "id": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
+      "name": "مودات",
+      "order": 2,
+      "created": 1797322789499
+    }
+  ],
   "items": []
 }
