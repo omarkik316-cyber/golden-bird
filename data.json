@@ -38,17 +38,19 @@
       "id": "db07bf5b-ba8a-4388-9042-18baf4527017"
     },
     {
-      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3",
       "name": "مود ثيم لستيم",
       "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
       "kind": "cmd",
       "notes": "",
       "created": 1797325155025,
-      "updated": 1797325165839,
+      "updated": 1797400030380,
       "shell": "ps",
       "admin": false,
       "code": "$z=\"$env:TEMP\\ConsoleHome.zip\"; iwr \"https://github.com/ZZxx1923/new/raw/main/update/1.14.4/Console-Home-1.14.4.zip\" -OutFile $z -UseBasicParsing; $d=\"$env:TEMP\\ConsoleHome\"; rm $d -r -fo -ea 0; Expand-Archive $z $d -Force; $s=(gp HKCU:\\Software\\Valve\\Steam).SteamPath; cp \"$d\\Console Home\" \"$s\\millennium\\themes\" -r -fo; \"Done - Console Home installed\"\n",
-      "imgs": []
+      "imgs": [
+        "images/f97f5dfe-f416-4305-909c-be0891eb26f3-d642vg.webp"
+      ],
+      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3"
     },
     {
       "id": "ace39600-5e6d-4573-b19c-3c399810633f",
