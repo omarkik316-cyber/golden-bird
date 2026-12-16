@@ -70,17 +70,19 @@
       "files": []
     },
     {
-      "id": "56c9a159-e256-4b45-923a-7e5c5390bf64",
       "name": "تفعيل ويندز وبرامج مايكروسوفت",
       "sec": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
       "kind": "cmd",
       "notes": "",
       "created": 1797332038158,
-      "updated": 1797332038158,
+      "updated": 1797400100095,
       "shell": "ps",
       "admin": false,
       "code": "irm https://get.activated.win | iex",
-      "imgs": []
+      "imgs": [
+        "images/56c9a159-e256-4b45-923a-7e5c5390bf64-yxbwad.webp"
+      ],
+      "id": "56c9a159-e256-4b45-923a-7e5c5390bf64"
     }
   ]
 }
