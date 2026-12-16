@@ -23,17 +23,19 @@
   ],
   "items": [
     {
-      "id": "db07bf5b-ba8a-4388-9042-18baf4527017",
       "name": "تويك نظامي",
       "sec": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
       "kind": "cmd",
       "notes": "",
       "created": 1797322973850,
-      "updated": 1797324428017,
+      "updated": 1797399861175,
       "shell": "ps",
       "admin": false,
       "code": "irm \"https://christitus.com/win\" | iex",
-      "imgs": []
+      "imgs": [
+        "images/db07bf5b-ba8a-4388-9042-18baf4527017-sv7etm.webp"
+      ],
+      "id": "db07bf5b-ba8a-4388-9042-18baf4527017"
     },
     {
       "id": "f97f5dfe-f416-4305-909c-be0891eb26f3",
@@ -49,6 +51,7 @@
       "imgs": []
     },
     {
+      "id": "ace39600-5e6d-4573-b19c-3c399810633f",
       "name": "تعريب لعبه show runner",
       "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
       "kind": "file",
@@ -62,10 +65,10 @@
       "imgs": [
         "images/ace39600-5e6d-4573-b19c-3c399810633f-t7zv36.webp"
       ],
-      "files": [],
-      "id": "ace39600-5e6d-4573-b19c-3c399810633f"
+      "files": []
     },
     {
+      "id": "56c9a159-e256-4b45-923a-7e5c5390bf64",
       "name": "تفعيل ويندز وبرامج مايكروسوفت",
       "sec": "7b824bc8-5f48-4332-98ed-e41e4bc86c1d",
       "kind": "cmd",
@@ -75,8 +78,7 @@
       "shell": "ps",
       "admin": false,
       "code": "irm https://get.activated.win | iex",
-      "imgs": [],
-      "id": "56c9a159-e256-4b45-923a-7e5c5390bf64"
+      "imgs": []
     }
   ]
 }
