@@ -43,7 +43,7 @@
       "kind": "cmd",
       "notes": "",
       "created": 1797325155025,
-      "updated": 1797543839935,
+      "updated": 1797618500957,
       "shell": "ps",
       "admin": false,
       "code": "irm https://raw.githubusercontent.com/ZZxx1923/new/main/install.ps1 | iex",
