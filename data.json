@@ -38,6 +38,7 @@
       ]
     },
     {
+      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3",
       "name": "مود ثيم لستيم",
       "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
       "kind": "cmd",
@@ -49,8 +50,7 @@
       "code": "irm https://raw.githubusercontent.com/ZZxx1923/new/main/install.ps1 | iex",
       "imgs": [
         "images/f97f5dfe-f416-4305-909c-be0891eb26f3-d642vg.webp"
-      ],
-      "id": "f97f5dfe-f416-4305-909c-be0891eb26f3"
+      ]
     },
     {
       "id": "ace39600-5e6d-4573-b19c-3c399810633f",
@@ -83,6 +83,29 @@
       "imgs": [
         "images/56c9a159-e256-4b45-923a-7e5c5390bf64-yxbwad.webp"
       ]
+    },
+    {
+      "name": "تعريب لعبه hela",
+      "sec": "bd2cf99c-5bc2-44b2-a423-266de457bb88",
+      "kind": "file",
+      "notes": "",
+      "created": 1797863357123,
+      "updated": 1797863357123,
+      "url": "",
+      "path": "",
+      "size": "",
+      "ver": "",
+      "imgs": [
+        "images/036d2dac-8586-4880-8ab6-49750613a476-sfjzzi.webp"
+      ],
+      "files": [
+        {
+          "n": "Hela_Arabic.zip",
+          "s": 2470032,
+          "p": "files/036d2dac-8586-4880-8ab6-49750613a476/Hela_Arabic.zip"
+        }
+      ],
+      "id": "036d2dac-8586-4880-8ab6-49750613a476"
     }
   ]
 }
